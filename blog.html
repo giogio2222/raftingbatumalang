@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Blog & Berita - Rafting Batu Malang</title>
+    <meta name="description"
+        content="Kumpulan artikel, tips, dan berita terbaru seputar dunia rafting dan wisata di Batu Malang.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header" class="scrolled">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="https://ui-avatars.com/api/?name=Rafting+Batu+Malang&background=FF6B35&color=fff&size=256&font-size=0.3"
+                        alt="Rafting Batu Malang Logo">
+                </a>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="https://wa.me/6282257391460" class="btn btn-primary"
+                            style="padding: 10px 25px;">Booking</a></li>
+                </ul>
+
+                <div class="mobile-toggle" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section
+        style="background: linear-gradient(rgba(0, 78, 100, 0.8), rgba(0, 78, 100, 0.8)), url('https://images.unsplash.com/photo-1544383333-54acc170327f?auto=format&fit=crop&q=80&w=2000') center/cover; padding: 150px 0 100px; color: white; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3.5rem; margin-bottom: 10px;">Blog & Berita</h1>
+            <p style="font-size: 1.2rem; opacity: 0.9;">Inspirasi Petualangan & Tips Rafting Terkini</p>
+        </div>
+    </section>
+
+    <!-- Blog Listing -->
+    <section>
+        <div class="container">
+            <div class="packages-grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));">
+                <!-- Blog 1 -->
+                <article class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1517176118179-652431718cb1?auto=format&fit=crop&q=80&w=800"
+                            alt="Tips Rafting">
+                    </div>
+                    <div class="card-body">
+                        <div
+                            style="font-size: 0.8rem; color: var(--primary); font-weight: 700; margin-bottom: 10px; text-transform: uppercase;">
+                            Tips & Trik</div>
+                        <h3>5 Persiapan Wajib Sebelum Rafting</h3>
+                        <p style="margin-bottom: 20px; color: var(--text-muted); font-size: 0.95rem;">Pastikan kondisi
+                            fisik dan mental Anda siap menghadapi jeram. Berikut adalah daftar persiapan...</p>
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 15px; margin-top: 20px;">
+                            <span style="font-size: 0.85rem; color: var(--text-muted);"><i class="far fa-calendar"></i>
+                                15 Feb 2026</span>
+                            <a href="#" style="color: var(--primary); font-weight: 700; font-size: 0.9rem;">BACA
+                                SELENGKAPNYA <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog 2 -->
+                <article class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1594140027668-cb041f025e10?auto=format&fit=crop&q=80&w=800"
+                            alt="Destinasi Batu">
+                    </div>
+                    <div class="card-body">
+                        <div
+                            style="font-size: 0.8rem; color: var(--primary); font-weight: 700; margin-bottom: 10px; text-transform: uppercase;">
+                            Destinasi</div>
+                        <h3>Mengapa Batu Malang Jadi Lokasi Rafting Terbaik?</h3>
+                        <p style="margin-bottom: 20px; color: var(--text-muted); font-size: 0.95rem;">Pesona alam
+                            pegunungan dan arus sungai yang stabil sepanjang tahun menjadikan Batu Malang...</p>
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 15px; margin-top: 20px;">
+                            <span style="font-size: 0.85rem; color: var(--text-muted);"><i class="far fa-calendar"></i>
+                                10 Feb 2026</span>
+                            <a href="#" style="color: var(--primary); font-weight: 700; font-size: 0.9rem;">BACA
+                                SELENGKAPNYA <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog 3 -->
+                <article class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1544383333-54acc170327f?auto=format&fit=crop&q=80&w=800"
+                            alt="Keamanan Rafting">
+                    </div>
+                    <div class="card-body">
+                        <div
+                            style="font-size: 0.8rem; color: var(--primary); font-weight: 700; margin-bottom: 10px; text-transform: uppercase;">
+                            Keamanan</div>
+                        <h3>Mengenal Grade Kesulitan Sungai di Malang</h3>
+                        <p style="margin-bottom: 20px; color: var(--text-muted); font-size: 0.95rem;">Setiap sungai
+                            memiliki tingkat kesulitan yang berbeda. Pahami level jeram sebelum Anda...</p>
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 15px; margin-top: 20px;">
+                            <span style="font-size: 0.85rem; color: var(--text-muted);"><i class="far fa-calendar"></i>
+                                05 Feb 2026</span>
+                            <a href="#" style="color: var(--primary); font-weight: 700; font-size: 0.9rem;">BACA
+                                SELENGKAPNYA <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination Placeholder -->
+            <div style="display: flex; justify-content: center; gap: 10px; margin-top: 50px;">
+                <span
+                    style="width: 40px; height: 40px; border: 1px solid var(--primary); background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; border-radius: 5px; cursor: pointer;">1</span>
+                <span
+                    style="width: 40px; height: 40px; border: 1px solid #eee; display: flex; align-items: center; justify-content: center; border-radius: 5px; cursor: pointer;">2</span>
+                <span
+                    style="width: 40px; height: 40px; border: 1px solid #eee; display: flex; align-items: center; justify-content: center; border-radius: 5px; cursor: pointer;">3</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Buttons -->
+    <div class="floating-actions">
+        <button class="float-btn float-top" id="backToTop" onclick="scrollToTop()">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+        <a href="https://wa.me/6282257391460" class="float-btn float-wa" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <img src="https://ui-avatars.com/api/?name=Rafting+Batu+Malang&background=FF6B35&color=fff&size=256&font-size=0.3"
+                            alt="Logo">
+                    </a>
+                    <p style="margin-top: 15px; color: rgba(255,255,255,0.7);">Penyedia layanan rafting nomor satu di
+                        Batu Malang dengan standar keamanan internasional.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog & Berita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#">Rafting Personal</a></li>
+                        <li><a href="#">Rafting Family</a></li>
+                        <li><a href="#">Corporate Outing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fas fa-phone" style="width: 20px;"></i> 0822 5739 1460</li>
+                        <li><i class="fas fa-envelope" style="width: 20px;"></i> info@baturafting.com</li>
+                        <li><i class="fas fa-map-marker-alt" style="width: 20px;"></i> Jl. Raya Batu, Malang</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Rafting Batu Malang. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const backToTop = document.getElementById('backToTop');
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        // Toggle mobile menu
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Scroll to top
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+
+</html>
